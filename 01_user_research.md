@@ -19,8 +19,8 @@ Anonymous online survey, 30 Dec 2026. 18 responses, 13 with permission to quote.
 ## Assumptions Invalidated
 | What I believed before | What I found | How it changed my direction |
 |---|---|---|
-| | | |
-| | | |
+| Most people already use AI to check bills | Only 7 of 18 said they had used AI for work like this | I would start in "Suggest only" mode with a simple first task |
+| AI mistakes are the main problem when checking bills | Problems also included a high bill, a missed discount and a portal not updating | I would check invoices against records, not only the AI's reading |
 
 ## Limitations
 None of the respondents identified as a finance manager. Many answers were short or blank, and some may not describe real experiences. Some examples are about coding or personal payments, not vendor invoices.
