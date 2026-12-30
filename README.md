@@ -5,9 +5,10 @@ An AI copilot prototype that helps a finance manager review vendor invoices and 
 **Live prototype:** https://invoice-trust-compass.lovable.app
 
 ## Documents
+- [User research](01_user_research.md)
 - [Competitive teardown](02_competitive_teardown.md)
-- [PRD](03_prd.md)
-- [Metrics](05_metrics.md)
+- [PRD and strategy](03_prd_and_strategy.md)
+- [Metrics and experiment](05_metrics_and_experiment.md)
 
 ## Known issues
 - All data is mocked and resets on reload.
