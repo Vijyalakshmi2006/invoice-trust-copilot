@@ -6,7 +6,7 @@ An AI copilot prototype that helps a finance manager review vendor invoices and 
 
 ## Documents
 - [Competitive teardown](02_competitive_teardown.md)
-- - [PRD](03_prd.md)
+- [PRD](03_prd.md)
 
 ## Known issues
 - All data is mocked and resets on reload.
