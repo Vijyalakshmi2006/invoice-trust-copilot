@@ -19,3 +19,13 @@ When an invoice arrives, help me decide whether to pay it, and show me what I st
 
 ## Evidence
 See the [competitive teardown](02_competitive_teardown.md).
+
+## AI failure matrix
+This is the intended design. Not all of it is in the prototype yet.
+
+| Situation | UX pattern | Microcopy | Fallback | Feedback signal |
+|---|---|---|---|---|
+| Invoice half unreadable | Warning at top, approval blocked | "We can't read the total. Check the original and enter the amount." | Manual entry | Corrected value |
+| Two policy versions conflict | Both shown side by side | "These policies disagree. Choose which one applies." | Hold for policy owner | Version chosen |
+| User overrides the AI | Reason box before confirming | "You're overriding the recommendation. Why?" | Keep both decisions in audit log | Override rate and reason |
+| Paying above $1,000 | Second confirmation | "Pay [amount] to [vendor]? This can't be undone." | Cancel and keep on hold | Cancellations and later errors |
