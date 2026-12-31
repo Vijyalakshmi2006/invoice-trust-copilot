@@ -15,3 +15,4 @@ An AI copilot prototype that helps a finance manager review vendor invoices and 
 - Brightline's explanation mentions the $1,500 surcharge but omits that freight is $135 below the PO, so it doesn't fully explain the $1,365 gap.
 - The confirmation before approving an invoice above $1,000 does not repeat the vendor and amount.
 - Overriding the $8,940 invoice needs only a typed reason, with no second check.
+- ₹ values use a fixed demo rate of ₹93.75 per $1.
