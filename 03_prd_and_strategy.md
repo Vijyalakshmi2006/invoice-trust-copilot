@@ -18,7 +18,7 @@ When an invoice arrives, help me decide whether to pay it, and show me what I st
 - **Chat assistant:** does not directly help verify an invoice.
 
 ## Evidence
-See the [competitive teardown](02_competitive_teardown.md).
+A survey of 18 people ([user research](01_user_research.md)) found several who want sources or verification before trusting AI. See also the [competitive teardown](02_competitive_teardown.md). The finance-manager segment is still a hypothesis, since no respondent identified as one.
 
 ## AI failure matrix
 This is the intended design. Not all of it is in the prototype yet.
